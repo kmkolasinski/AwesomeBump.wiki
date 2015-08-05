@@ -1,5 +1,6 @@
-Welcome to the AwesomeBump wiki!
-Sooner or later I will move here all the content from the current http://awesomebump.besaba.com/.
+**Welcome to the AwesomeBump wiki!** This is the right place for documentation about using and (soon) developing AwesomeBump.
+
+*This wiki is under construction, please stand by.*
 
 # Usage
 
