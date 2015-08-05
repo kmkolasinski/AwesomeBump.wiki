@@ -14,7 +14,7 @@ It is recommended to have a graphics card that supports OpenGL 4.0. An OpenGL 3.
 
 Run the binary (on Windows it's `AwesomeBump.exe`). You will see a window with lots of options pop up, similar to this:
 
-![AwesomeBump window](https://lut.im/JEBQozrt/LmpqHTAF)
+[![AwesomeBump window](https://lut.im/JEBQozrt/LmpqHTAF)](https://lut.im/JEBQozrt/LmpqHTAF)
 
 ## Using the interface
 
