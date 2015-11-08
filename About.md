@@ -27,5 +27,6 @@ I would like to thanks those people for thier big effort to make this software m
 * [hevedy](https://github.com/Hevedy)
 * [robert42](https://github.com/Robert42)
 * [CodePhase](https://github.com/CodePhase)
+* [Calinou ](https://github.com/Calinou)
 
 and many others !!! 
