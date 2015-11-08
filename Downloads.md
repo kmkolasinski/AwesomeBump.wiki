@@ -1,7 +1,8 @@
 
 <h2>Prerequisites:</h2>
 <p style="padding-left: 30px;">In order to run AwesomeBump your graphics card must  support openGL version greater or equal 3.30 (AB was tested on NVIDIA GT 650).
-Please make sure that you have installed new graphics drivers. In case of problem please see the  [FAQ](https://github.com/kmkolasinski/AwesomeBump/wiki/FAQ)section.</p>
+Please make sure that you have installed new graphics drivers. In case of problem please see the  
+<a href=https://github.com/kmkolasinski/AwesomeBump/wiki/FAQ>FAQ</a> section.</p>
 <h2>Source code:</h2>
 <p>Building from source code instruction file : <a title="pdf fle" href="https://github.com/kmkolasinski/AwesomeBump/releases/tag/BuildingAB">link</a></p>
 <ul>
