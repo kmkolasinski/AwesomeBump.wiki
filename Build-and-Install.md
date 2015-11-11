@@ -29,8 +29,16 @@ Don't forget the `..` after `cmake [options]`!
 TODO
 
 ### qmake
-The source tree includes a script that will build AwesomeBump using qmake called `unixBuildScript.sh`.  To use it, edit the script and update the Qt path variable and/or the qmake binary name (qmake-qt5 in Fedora for example) if necessary.  Then execute the script: `sh unixBuildScript.sh`.  Then start the program:
+Build script: The source tree includes a script that will build AwesomeBump using qmake called `unixBuildScript.sh`.  To use it, edit the script and update the Qt path variable and/or the qmake binary name (qmake-qt5 in Fedora for example) if necessary.  Then execute the script: `sh unixBuildScript.sh`.  Then start the program:
 ```
 cd Bin/
 ./AwesomeBump
 ```
+Manual:  Manually using qmake allows for using the OpenGL 3.3.0 flag like this: `qmake "CONFIG+=release_gl330"`.  To manually use qmake:
+```
+cd Sources
+qmake [options]
+make
+cp AwesomeBump ../Bin
+```
+Please note that some platforms use different binary names for qmake.  For example Fedora's binary in qt5 is qmake-qt5.
