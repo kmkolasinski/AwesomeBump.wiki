@@ -1,4 +1,4 @@
-There are several ways to compile AwesomeBump: via cmake, QtCreator, or qmake.  In all cases, it is required to first install dependency development packages.  These include:
+There are several ways to compile AwesomeBump: via cmake, QtCreator, or qmake.  Please note that the executable binary's name for the cmake method is `awesomebump` but is `AwesomeBump` with the QtCreator and qmake methods.  Case is important in Linux but not Windows.  In all cases, it is required to first install dependency development packages.  These include:
 
 **Fedora**
 * qt5-qtbase
