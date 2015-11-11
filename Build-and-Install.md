@@ -1,4 +1,4 @@
-There are several ways to compile AwesomeBump, via cmake, QtCreator, or qmake.  In all cases, it is required to first install dependency development packages.  These include:
+There are several ways to compile AwesomeBump: via cmake, QtCreator, or qmake.  In all cases, it is required to first install dependency development packages.  These include:
 
 **Fedora**
 * qt5-qtbase
@@ -8,12 +8,12 @@ There are several ways to compile AwesomeBump, via cmake, QtCreator, or qmake.  
 
 ### cmake
 cmake is used on the command line.  Several options are available:
-* `-DCMAKE_BUILD_TYPE=Release`  Will do a Release build. `make install` is required afterwards for the program to function.  The default CMAKE_BUILD_TYPE is Default.
+* `-DCMAKE_BUILD_TYPE=Release`  Will do a Release build. `make install` is required afterwards for the program to function.  The default CMAKE_BUILD_TYPE is Debug.
 * `-Drelease_gl330=1`  Enables OpenGL 3.3.0 support.
-* `-DRESOURCE_BASE=<path>`  Optional path (absolute or relative) to place resource files when installing via `make install`. Defaults to /usr/local/lib64/awesomebump when doing a Release build. Defaults to the binary's build directory for all other build types.
-* `-DCMAKE_INSTALL_PREFIX=<path>`  Optional path prefix for installing the binary and resource files when doing make install.
+* `-DRESOURCE_BASE=<path>`  Optional path (absolute or relative) to place resource files when installing via `make install`. Defaults to <u>/usr/local/lib64/awesomebump</u> when doing a Release build. Defaults to the binary's build directory for all other build types.
+* `-DCMAKE_INSTALL_PREFIX=<path>`  Optional path prefix for installing the binary and relative path resource files when doing `make install`.
 
-For convenience when doing a non-Release build, `make install` will copy all of the resource files from Bin/ to the binary's build directory for you. This isn't required though, and you can optionally copy the binary to the resource directory (Bin/) as before this commit or copy the resource files (Bin/*) to the build directory.
+For convenience when doing a non-Release build, `make install` will copy all of the resource files from Bin/ to the binary's build directory for you. This isn't required though, and you can optionally copy the binary to the resource directory (Bin/) or copy the resource files (Bin/*) to the build directory.
 Here's the preferred way to use this:
 ```
 cd <AB-source-dir>
@@ -39,6 +39,8 @@ Manual:  Manually using qmake allows for using the OpenGL 3.3.0 flag like this: 
 cd Sources
 qmake [options]
 make
-cp AwesomeBump ../Bin
+cp Build/Bin/AwesomeBump ../Bin
 ```
 Please note that some platforms use different binary names for qmake.  For example Fedora's binary in qt5 is qmake-qt5.
+
+Installing when using this compile method is a manual process.  You will need to copy the binary at Source/Build/Bin/AwesomeBump and also Bin/* to the same directory someplace in your filesystem.  That place is your choice.  Then just run the binary.
