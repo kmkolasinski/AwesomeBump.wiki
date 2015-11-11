@@ -7,3 +7,6 @@
 # Usage
 
 - [[Basic Usage]]
+
+# Build and Install
+- [[Build and Install]]
