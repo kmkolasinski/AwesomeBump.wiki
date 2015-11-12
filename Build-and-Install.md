@@ -26,7 +26,7 @@ make install
 Don't forget the `..` after `cmake [options]`!
 
 ### QtCreator
-TODO
+An excellent walk through is available as part of AB's source download but here's a separate link for convenience: [QtCreator Instructions](https://github.com/kmkolasinski/AwesomeBump/blob/master/BuildingInstruction.pdf)
 
 ### qmake
 Build script: The source tree includes a script that will build AwesomeBump using qmake called `unixBuildScript.sh`.  To use it, edit the script and update the Qt path variable and/or the qmake binary name (qmake-qt5 in Fedora for example) if necessary.  Then execute the script: `sh unixBuildScript.sh`.  Then start the program:
