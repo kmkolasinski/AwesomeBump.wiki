@@ -6,6 +6,10 @@ There are several ways to compile AwesomeBump: via cmake, QtCreator, or qmake.  
 * libQGLViewer-qt5-devel
 * mesa-libGL-devel
 
+On the command line, you can retrieve the source code using git:
+`git clone https://github.com/kmkolasinski/AwesomeBump.git`
+This will create a local repository in a folder called AwesomeBump.
+
 ### cmake
 cmake is used on the command line.  Several options are available:
 * `-DCMAKE_BUILD_TYPE=Release`  Will do a Release build. `make install` is required afterwards for the program to function.  The default CMAKE_BUILD_TYPE is Debug.
