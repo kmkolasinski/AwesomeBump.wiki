@@ -18,7 +18,8 @@ cmake is used on the command line.  Several options are available:
 * `-DCMAKE_INSTALL_PREFIX=<path>`  Optional path prefix for installing the binary and relative path resource files when doing `make install`.
 
 For convenience when doing a non-Release build, `make install` will copy all of the resource files from Bin/ to the binary's build directory for you. This isn't required though, and you can optionally copy the binary to the resource directory (Bin/) or copy the resource files (Bin/*) to the build directory.
-Here's the preferred way to use this:
+
+Here's the preferred way to compile with cmake:
 ```
 cd <AB-source-dir>
 mkdir build
@@ -30,15 +31,15 @@ make install
 Don't forget the `..` after `cmake [options]`!
 
 ### QtCreator
-An excellent walk through is available as part of AB's source download but here's a separate link for convenience: [QtCreator Instructions](https://github.com/kmkolasinski/AwesomeBump/blob/master/BuildingInstruction.pdf)
+An excellent walk through using this method is available as part of AB's source download.  It comes complete with screenshots. Here's a separate link for convenience: [QtCreator Instructions](https://github.com/kmkolasinski/AwesomeBump/blob/master/BuildingInstruction.pdf).  This walkthrough includes instructions for building with QtCreator on Windows.
 
 ### qmake
-Build script: The source tree includes a script that will build AwesomeBump using qmake called `unixBuildScript.sh`.  To use it, edit the script and update the Qt path variable and/or the qmake binary name (qmake-qt5 in Fedora for example) if necessary.  Then execute the script: `sh unixBuildScript.sh`.  Then start the program:
+**Build script:** The source tree includes a script that will build AwesomeBump using qmake called `unixBuildScript.sh`.  To use it, edit the script and update the Qt path variable and/or the qmake binary name (qmake-qt5 in Fedora for example) if necessary.  Then execute the script: `sh unixBuildScript.sh`.  Then start the program:
 ```
 cd Bin/
 ./AwesomeBump
 ```
-Manual:  Manually using qmake allows for using the OpenGL 3.3.0 flag like this: `qmake "CONFIG+=release_gl330"`.  To manually use qmake:
+**Manual:**  Manually using qmake allows for using the OpenGL 3.3.0 flag like this: `qmake "CONFIG+=release_gl330"`.  To manually use qmake:
 ```
 cd Sources
 qmake [options]
